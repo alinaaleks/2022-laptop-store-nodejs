@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="css/style.css" rel="stylesheet" type="text/css">
+  <title>{%PRODUCTNAME%} /// The Laptop Store!</title>
+</head>
+
+<body>
+  <div class="container">
+    <h1 class="heading">The Laptop Store!</h1>
+    <figure class="laptop">
+      <p class="laptop__price">${%PRICE%}</p>
+      <a class="btn-back" href="/products">
+        <span class="emoji-left">👈</span>
+        Back
+      </a>
+      <div class="laptop__hero">
+        <img class="laptop__img" src="/{%IMAGE%}" alt="{%PRODUCTNAME%}">
+      </div>
+      <h2 class="laptop__name">{%PRODUCTNAME%}</h2>
+      <div class="laptop__details">
+        <p><span class="enoji-left">🖥</span> {%SCREEN%}</p>
+        <p><span class="enoji-left">🧮</span> {%CPU%}</p>
+        <p><span class="enoji-left">💾</span> {%STORAGE%}</p>
+        <p><span class="enoji-left">📦</span> {%RAM%}</p>
+      </div>
+      <p class="laptop__description">{%DESCRIPTION%}</p>
+      <p class="source">Source: 
+        <a href="https://www.techradar.com/news/mobile-computing/laptops/best-laptops-1304361" target="blank">https://www.techradar.com/news/mobile-computing/laptops/best-laptops-1304361</a>
+      </p>
+      <a class="laptop__link" href="#">Buy now for ${%PRICE%}
+        <span class="emoji-right">😍🎉</span>
+      </a>
+    </figure>
+  </div>
+</body>
+</html>
